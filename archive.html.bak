@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>지난호 | HR Insight Monthly</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <h1 class="logo">HR Insight Monthly</h1>
+  </div>
+</header>
+
+<main class="container archive">
+
+  <h2>지난호 보기</h2>
+
+  <ul class="issue-list">
+    <li>
+      <span>2026.01</span>
+      <a href="issue-2026-01.html">관리의 HR에서 조직을 설계하는 HR로</a>
+    </li>
+      <li>
+      <span>2026.02</span>
+      <a href="issue-2026-01.html">설날에 집중하는 인사 관</a>
+    </li>
+     <li>
+      <span>2026.03</span>
+      <a href="issue-2026-01.html">이제는 사람이다.</a>
+    </li>
+     <li>
+      <span>2026.04</span>
+      <a href="issue-2026-01.html">이렇게 하면 되는거야?</a>
+    </li>
+ 
+  </ul>
+
+</main>
+
+<footer class="footer">
+  <p>ⓒ 2026 HR Insight Monthly</p>
+</footer>
+
+</body>
+</html>

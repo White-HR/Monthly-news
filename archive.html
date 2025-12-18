@@ -1,0 +1,214 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>지난호 보기 | HR Insight Monthly</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", "Apple SD Gothic Neo", Arial, sans-serif;
+      background-color: #f5f6f8;
+      color: #222;
+      line-height: 1.8;
+    }
+
+    /* Header */
+    header {
+      background: #111;
+      color: #fff;
+      padding: 22px 0;
+    }
+
+    header .container {
+      width: 920px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header nav a {
+      color: #fff;
+      margin-left: 22px;
+      text-decoration: none;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .logo-area img {
+      max-height: 40px;
+      width: auto;
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      background-image: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e");
+      background-size: cover;
+      background-position: center;
+      padding: 120px 20px;
+      color: #fff;
+    }
+
+    .hero .overlay {
+      max-width: 920px;
+      margin: 0 auto;
+      background: rgba(0,0,0,0.6);
+      padding: 50px;
+    }
+
+    .hero h2 {
+      font-size: 38px;
+      margin: 0 0 12px 0;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.95;
+    }
+
+    /* Main */
+    main {
+      width: 920px;
+      margin: 80px auto;
+      background: #ffffff;
+      padding: 60px;
+    }
+
+    .issue-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .issue-card {
+      border: 1px solid #e5e5e5;
+      padding: 25px;
+      transition: 0.2s;
+    }
+
+    .issue-card:hover {
+      box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    }
+
+    .issue-card .month {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 8px;
+    }
+
+    .issue-card h3 {
+      font-size: 18px;
+      margin: 0 0 12px 0;
+    }
+
+    .issue-card a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 50px 0;
+      font-size: 14px;
+      color: #777;
+    }
+
+    @media (max-width: 980px) {
+      header .container,
+      main {
+        width: 95%;
+      }
+
+      main {
+        padding: 40px 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <a href="index.html" class="logo-area">
+      <img src="assets/logo.png" alt="회사 로고">
+    </a>
+
+    <nav>
+      <a href="index.html">최신호</a>
+      <a href="archive.html">지난호</a>
+      <a href="#">About</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="overlay">
+    <h2>지난호 아카이브</h2>
+    <p>HR Insight Monthly의 이전 호를 한눈에 살펴보세요.</p>
+  </div>
+</section>
+
+<main>
+
+  <section class="issue-list">
+
+    <!-- 2026년 1월호 -->
+    <div class="issue-card">
+      <div class="month">2026년 1월호</div>
+      <h3>
+        <a href="issue-2026-01.html">
+          2026년, HR은 관리자가 아니라 ‘조직 설계자’가 된다
+        </a>
+      </h3>
+    </div>
+  <!-- 2026년2월호 -->
+    <div class="issue-card">
+      <div class="month">2026년 2월호</div>
+      <h3>
+        <a href="2026-02.pdf">
+          2026년, 경쟁사의 HR 트랜
+        </a>
+      </h3>
+    </div>
+      <!-- 2026년 3월호 -->
+    <div class="issue-card">
+      <div class="month">2026년 3월호</div>
+      <h3>
+        <a href="issue-2026-01.html">
+          2026년,드 1월 기사의 원무 페이지
+        </a>
+      </h3>
+    </div>
+    <!-- 예시: 이후 월 추가 -->
+    <div class="issue-card">
+      <div class="month">2025년 12월호</div>
+      <h3>
+        <a href="#">
+          데이터 기반 HR 의사결정은 어디까지 가능한가
+        </a>
+      </h3>
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  © 2026 HR Insight Monthly
+</footer>
+
+</body>
+</html>
